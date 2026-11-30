@@ -2,4 +2,4 @@
 
 I was bored so I made this
 
-[Releases](https://github.com/ohnahmate/Fake-OS-HTML/releases)
+# [Releases](https://github.com/ohnahmate/Fake-OS-HTML/releases)
